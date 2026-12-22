@@ -3,16 +3,16 @@ module github.com/k1LoW/tailor-um
 go 1.26.8
 
 require (
-	buf.build/gen/go/tailor-inc/tailor/protocolbuffers/go v1.36.12-20260908075330-54a7d553e9a3.2
-	connectrpc.com/connect v1.21.0
-	github.com/k1LoW/tailor-client-go v0.4.0
+	buf.build/gen/go/tailor-inc/tailor/protocolbuffers/go v1.36.12-20261126045825-3a50ee0df793.2
+	connectrpc.com/connect v1.21.1
+	github.com/k1LoW/tailor-client-go v0.5.0
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
 	github.com/spf13/cobra v1.10.2
 )
 
 require (
 	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20250717185734-6c6e0d3c608e.2 // indirect
-	buf.build/gen/go/tailor-inc/tailor/connectrpc/go v1.20.0-20260904015633-0ba2ac252f7d.1 // indirect
+	buf.build/gen/go/tailor-inc/tailor/connectrpc/go v1.21.1-20261126045825-3a50ee0df793.1 // indirect
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/goccy/go-yaml v1.19.2 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
